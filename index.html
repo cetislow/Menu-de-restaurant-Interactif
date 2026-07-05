@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Saveurs du Congo</title>
+</head>
+<body>
+
+<header>
+    <h1>Restaurant Saveurs du Congo</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#entrees">Entrées</a></li>
+            <li><a href="#plats">Plats</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#boissons">Boissons</a></li>
+            <li><a href="#reservation">Réservation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Spécial du jour</h2>
+
+        <article>
+            <h3>Poulet Moambe</h3>
+
+            <img src="../Restaurant/images/mouambe.png" alt="Poulet Moambe" width="300">
+
+            <p>
+                Délicieux poulet préparé avec une sauce à base de noix de palme,
+                accompagné de riz blanc.
+            </p>
+
+            <p><strong>Prix :</strong> 6 500 FCFA</p>
+        </article>
+    </section>
+
+    <section id="entrees">
+        <h2>Entrées</h2>
+
+        <article>
+            <h3>Salade de légumes</h3>
+              <img src="../Restaurant/images/legume.png" alt="Salade de légumes" width="300">
+            <p>Salade fraîche composée de légumes locaux.</p>
+            <p><strong>Ingrédients :</strong> tomate, concombre, laitue.</p>
+            <p><strong>Prix :</strong> 2 500 FCFA</p>
+        </article>
+    </section>
+
+    <section id="plats">
+        <h2>Plats</h2>
+
+        <article>
+            <h3>Saka-Saka</h3>
+             <img src="../Restaurant/images/sakasaka.png" alt="image de saka-saka" width="300">
+            <p>Feuilles de manioc pilées avec poisson fumé.</p>
+            <p><strong>Ingrédients :</strong> manioc, poisson fumé, huile de palme.</p>
+            <p><strong>Prix :</strong> 5 000 FCFA</p>
+        </article>
+
+        <article>
+            <h3>Poulet braisé</h3>
+             <img src="../Restaurant/images/pouletbanane.png" alt="image de poulet braisé avec banane " width="300" height="250">
+            <p>Poulet grillé accompagné d'aloco.</p>
+            <p><strong>Ingrédients :</strong> poulet, banane plantain.</p>
+            <p><strong>Prix :</strong> 7 000 FCFA</p>
+        </article>
+    </section>
+
+    <section id="desserts">
+        <h2>Desserts</h2>
+
+        <article>
+            <h3>Salade de fruits</h3>
+             <img src="../Restaurant/images/salade.png" alt="Salade de Fruit" width="300">
+            <p>fraise, raisin, papaye et banane.</p>
+            <p><strong>Prix :</strong> 2 000 FCFA</p>
+        </article>
+    </section>
+
+    <section id="boissons">
+        <h2>Boissons</h2>
+
+        <article>
+            <h3>Jus de Gingembre</h3>
+             <img src="../Restaurant/images/jus.png" alt="jus de gingembre" width="300">
+            <p>Boisson naturelle.</p>
+            <p><strong>Prix :</strong> 1 500 FCFA</p>
+        </article>
+
+        <article>
+            <h3>Eau minérale</h3>
+             <img src="../Restaurant/images/eau.png" alt="eau mineral" width="300">
+            <p><strong>Prix :</strong> 500 FCFA</p>
+        </article>
+    </section>
+
+    <section>
+        <h2>Tableau des prix</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Catégorie</th>
+                    <th>Prix minimum</th>
+                    <th>Prix maximum</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Entrées</td>
+                    <td>2 500 FCFA</td>
+                    <td>3 500 FCFA</td>
+                </tr>
+
+                <tr>
+                    <td>Plats</td>
+                    <td>5 000 FCFA</td>
+                    <td>7 000 FCFA</td>
+                </tr>
+
+                <tr>
+                    <td>Desserts</td>
+                    <td>2 000 FCFA</td>
+                    <td>3 000 FCFA</td>
+                </tr>
+
+                <tr>
+                    <td>Boissons</td>
+                    <td>500 FCFA</td>
+                    <td>2 000 FCFA</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Horaires d'ouverture</h2>
+
+        <dl>
+            <dt>Lundi - Vendredi</dt>
+            <dd>08h00 - 21h00</dd>
+
+            <dt>Samedi</dt>
+            <dd>09h00 - 22h00</dd>
+
+            <dt>Dimanche</dt>
+            <dd>10h00 - 20h00</dd>
+        </dl>
+    </section>
+
+    <section id="reservation">
+        <h2>Réservation</h2>
+
+        <form>
+
+            <label for="nom">Nom :</label><br>
+            <input type="text" id="nom" name="nom"><br><br>
+
+            <label for="email">Email :</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="personnes">Nombre de personnes :</label><br>
+            <input type="number" id="personnes" name="personnes"><br><br>
+
+            <label for="date">Date :</label><br>
+            <input type="date" id="date" name="date"><br><br>
+
+            <label for="message">Message :</label><br>
+            <textarea id="message" name="message" rows="5" cols="30" ></textarea><br><br>
+
+            <button type="submit">Réserver</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <h2>Contact</h2>
+
+    <p>Restaurant Saveurs du Congo</p>
+    <p>Téléphone : +242 06 123 45 67</p>
+    <p>Email : contact@saveursducongo.com</p>
+
+    <p>&copy; 2026 Restaurant Saveurs du Congo</p>
+</footer>
+
+</body>
+</html>
